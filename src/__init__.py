@@ -1,0 +1,1 @@
+"""EBooks Notes pipeline package."""
